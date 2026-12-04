@@ -1,3 +1,5 @@
+[![爱发电](https://img.shields.io/badge/爱发电-赞助支持-946ce6?style=for-the-badge)](https://afdian.com/a/Railgun19457)
+
 ## About me
 - College student
 - Hobbyist developer
